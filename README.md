@@ -1,6 +1,6 @@
 # mcp-tool-server
 
-[![CI](https://github.com/FaizKhan8957/mcp-tool-server/actions/workflows/ci.yml/badge.svg)](https://github.com/FaizKhan8957/mcp-tool-server/actions/workflows/ci.yml)
+[![CI](https://github.com/faizkhantech/mcp-tool-server/actions/workflows/ci.yml/badge.svg)](https://github.com/faizkhantech/mcp-tool-server/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.11%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
@@ -78,7 +78,7 @@ coerce numeric strings, so CSV columns behave like their JSON equivalents.
 Requires Python 3.11+ and [uv](https://docs.astral.sh/uv/).
 
 ```bash
-git clone https://github.com/FaizKhan8957/mcp-tool-server.git
+git clone https://github.com/faizkhantech/mcp-tool-server.git
 cd mcp-tool-server
 uv sync
 
@@ -149,7 +149,7 @@ Without cloning, `uvx` can run it straight from GitHub:
     "workspace-tools": {
       "command": "uvx",
       "args": [
-        "--from", "git+https://github.com/FaizKhan8957/mcp-tool-server",
+        "--from", "git+https://github.com/faizkhantech/mcp-tool-server",
         "mcp-tool-server", "--root", "/absolute/path/to/workspace"
       ]
     }
