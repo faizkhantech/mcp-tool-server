@@ -137,7 +137,7 @@ async def test_prompts(client: Client) -> None:
 
 
 async def test_stdio_subprocess(workspace: Path) -> None:
-    """Launch the real CLI over stdio, the way Claude Desktop or Claude Code would."""
+    """Launch the real CLI over stdio, the way a desktop or CLI client would."""
     params = StdioServerParameters(
         command=sys.executable,
         args=["-m", "mcp_tool_server", "--root", str(workspace)],
